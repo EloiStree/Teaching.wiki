@@ -40,7 +40,7 @@
   - [Développeur Java orienté cloud](http://jams.center/certifications/J2EE.JPG)
   - [Certificat d'Enseignement Secondaire supérieur](http://jams.center/certifications/CESS.JPG) 
 - [Downloadable curriculum, PDF](http://jams.center/cv/2017_Eloi_cv_vr.pdf)
-- [Criminal Record]()
+- [Clean Criminal Record](http://jams.center/cv/ExtraitCasierJudiciaire.pdf)
 ## History 
 - Reward
   - Up-Ways [Brussels](http://www.lavenir.net/cnt/dmf20170502_00998061/upway-une-app-qui-localise-stations-bus-trams-et-metros-sur-la-carte-en-temps-reel-primee-au-hackathon-de-la-stib) & [Montréal](https://bx1.be/news/lapplication-bruxelloise-upway-gagne-le-premier-hackathon-international-dedie-au-transport/)
