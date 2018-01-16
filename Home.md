@@ -14,12 +14,15 @@
 - __2016/11/17__: UCLL Hello VR ([Video](https://www.youtube.com/watch?v=c0H4T-7WbLo)) 
 - __2016/09/19__: Hello VR Android ([Info](https://www.meetup.com/fr-FR/Virtual-Reality-in-Belgium/events/233084944/?eventId=233084944))
 # Virtual Teacher simulator 
-[![](https://img.itch.zone/aW1hZ2UvMTgyMzI5Lzg1MjM1My5qcGc=/347x500/GmdGkz.jpg)](https://www.youtube.com/watch?v=GHykAvW7ZhE)     
+[![](https://img.itch.zone/aW1hZ2UvMTgyMzI5Lzg1MjM1My5qcGc=/original/JFR7%2FY.jpg)](https://www.youtube.com/watch?v=GHykAvW7ZhE)     
 [Watch game trailer](https://www.youtube.com/watch?v=GHykAvW7ZhE) - [More educational game](https://github.com/JamsCenter/2017_10_06_KissYourTeacher/wiki)
 
 ## Kiss your teacher game jam
 [![](https://github.com/JamsCenter/2017_10_06_KissYourTeacher/raw/master/WebRef/Images/1.jpg?raw=true)](https://youtu.be/qrgzx00RCBI)        
-"Un jeu éducatif, c'est avant tout ... Un jeu !" _Laurent Grumieux_
+[_"Un jeu éducatif, c'est avant tout... Un jeu !", Laurent Grumieux_](https://youtu.be/qrgzx00RCBI?t=142)
+- [What is the kiss your teacher game jam ?](https://youtu.be/qrgzx00RCBI?t=124)
+- [Where can I find information on the previous event ?](https://github.com/JamsCenter/2017_10_06_KissYourTeacher/wiki)
+- [What is the ambiance of this kind of educative event  ?](https://www.youtube.com/playlist?list=PLTFXrECXb08Z711gCvL-WOqPwknzuFWQG)
  
 # Skills & Services
 [![](https://github.com/JamsCenter/Teaching/blob/master/WebRef/EloiStreeSkills2017.jpg)](https://docs.google.com/document/d/1oYvmpW8AlGxmX0fbCQzUhDohjQRVh8333s01QkuKsxc/edit?usp=sharing)
