@@ -26,4 +26,8 @@
  
 # Skills & Services
 [![](https://github.com/JamsCenter/Teaching/blob/master/WebRef/EloiStreeSkills2017.jpg)](https://docs.google.com/document/d/1oYvmpW8AlGxmX0fbCQzUhDohjQRVh8333s01QkuKsxc/edit?usp=sharing)
-Service Proposition: [Teaching](https://docs.google.com/document/d/1oYvmpW8AlGxmX0fbCQzUhDohjQRVh8333s01QkuKsxc/edit?usp=sharing)   -   __Certification__: [Java SE](http://jams.center/certifications/J2SE.JPG) - [Java EE](http://jams.center/certifications/J2EE.JPG) - [CESS](http://jams.center/certifications/CESS.JPG) - curriculum:[PDF](http://jams.center/cv/2017_Eloi_cv_vr.pdf)
+- Service Proposition: [Proposition](https://docs.google.com/document/d/1oYvmpW8AlGxmX0fbCQzUhDohjQRVh8333s01QkuKsxc/edit?usp=sharing)  
+- __Certification__:
+  - [Oracle Certified Professional, Java SE 6 Programmer](http://jams.center/certifications/J2SE.JPG) 
+  - [Développeur Java orienté cloud](http://jams.center/certifications/J2EE.JPG)
+  - [Certificat d'Enseignement Secondaire supérieur](http://jams.center/certifications/CESS.JPG) - curriculum:[PDF](http://jams.center/cv/2017_Eloi_cv_vr.pdf)
