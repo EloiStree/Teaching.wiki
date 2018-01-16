@@ -2,9 +2,8 @@
 # Given workshops & courses
 [![](https://scontent.fbru1-1.fna.fbcdn.net/v/t1.0-9/23754973_10214936340031673_94190270321766690_n.jpg?oh=8aa958a36655429bfcef481df355eae5&oe=5AF1D39C)](https://youtu.be/W1TRh4pAFzY)
 
-
+- *2017/12/11*: Game Developer in 100 Days [Objectifs](http://www.technifutur.be/formations-informatique-formations-pour-demandeurs-d-emploi-formation-game-developer) - [Online Course](http://jams.center/unity/)
 - __2017/11/20__: Virtual Reality Initation #3 ([Objectives](https://github.com/JamsCenter/Teaching/blob/master/Objectives/2017_11_20_HelloVR_Technobel.pdf))
-- __2017/10/30__: Game Developer in 100 Days [Objectifs](http://www.technifutur.be/formations-informatique-formations-pour-demandeurs-d-emploi-formation-game-developer) - [Online Course](http://jams.center/unity/)
 - __2017/10/06__: Creation of Teaching Simulator ([Video](https://youtu.be/GHykAvW7ZhE) - [Write-up](https://github.com/JamsCenter/2017_10_06_KissYourTeacher/wiki))
 - __2017/10/12__: Ambassador VR at Museomix ([Video](https://www.facebook.com/museomixBE/videos/1113864978748669/))
 - __2017/09/10__: Interface3 team initation to virtual reality ([Trailer](https://www.youtube.com/watch?v=dMkZRtVDVFs))
