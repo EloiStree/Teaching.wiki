@@ -10,3 +10,6 @@
   - [Développeur Java orienté cloud](http://jams.center/certifications/J2EE.JPG)
   - [Certificat d'Enseignement Secondaire supérieur](http://jams.center/certifications/CESS.JPG) 
 
+## Contact
+- eloi@jams.center
+- [Facebook](http://facebook.com/streeeloi) - [LinkedIn](https://www.linkedin.com/in/jamscenter/)
