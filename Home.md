@@ -43,8 +43,9 @@
 - [Criminal Record]()
 ## History 
 - Reward
- - Up-Ways [Brussels]() & [Montréal]()
- - 
- - 
+  - Up-Ways [Brussels](http://www.lavenir.net/cnt/dmf20170502_00998061/upway-une-app-qui-localise-stations-bus-trams-et-metros-sur-la-carte-en-temps-reel-primee-au-hackathon-de-la-stib) & [Montréal](https://bx1.be/news/lapplication-bruxelloise-upway-gagne-le-premier-hackathon-international-dedie-au-transport/)
+  - SimWheels [Brussels](https://www.facebook.com/simwheels/videos/378540242588074/)
+  - Design Space Analytics [Stuttgart](https://www.youtube.com/watch?v=qC3UC1z_lOs&t=16s)
+  - Unknow Radio [GDC](https://youtu.be/NBMxmFj_PN4)
 - [Projects & Research](http://www.jams.center/projectsandresearches/)
 - [Contests & Game Jam](http://www.jams.center/jamsandhacks/)
