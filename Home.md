@@ -24,6 +24,13 @@
 - [Where can I find information on the previous event ?](https://github.com/JamsCenter/2017_10_06_KissYourTeacher/wiki)
 - [What is the ambiance of this kind of educative event  ?](https://www.youtube.com/playlist?list=PLTFXrECXb08Z711gCvL-WOqPwknzuFWQG)
  
+# Open source courses under construction
+## Unity Starter Pack
+[![](https://camo.githubusercontent.com/fb30ddec6c3d524133d8a7207b3c6ce9cec8b982/68747470733a2f2f626c6f67732e756e69747933642e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031352f31322f43696e656d61746963496d616765456666656374735f426c6f67706f73745f53637265656e73686f745f30322e6a7067)](http://jams.center/unity)
+
+
+## Virtual reality initation
+[![](https://camo.githubusercontent.com/5b5ea6546c80b3c8a5a0fb649062a52aebbe1877/68747470733a2f2f7777772e6361626c656c6162732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031362f31302f57686f5f57696c6c5f57696e5f5468655f526163655f466f725f5669727475616c5f5265616c6974795f436f6e74656e745f53746576655f476c656e6e6f6e2e6a7067)](http://jams.center/vr)
 # Skills & Services
 [![](https://github.com/JamsCenter/Teaching/blob/master/WebRef/EloiStreeSkills2017.jpg)](https://docs.google.com/document/d/1oYvmpW8AlGxmX0fbCQzUhDohjQRVh8333s01QkuKsxc/edit?usp=sharing)
 ## Documents
