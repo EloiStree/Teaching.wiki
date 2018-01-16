@@ -2,15 +2,14 @@
 # Given workshops & courses
 [![](https://scontent.fbru1-1.fna.fbcdn.net/v/t1.0-9/23754973_10214936340031673_94190270321766690_n.jpg?oh=8aa958a36655429bfcef481df355eae5&oe=5AF1D39C)](https://youtu.be/W1TRh4pAFzY)
 
-- __30/10/2017__: Game Developer in 100 Days [Objectifs](http://www.technifutur.be/formations-informatique-formations-pour-demandeurs-d-emploi-formation-game-developer) - [Online Course](http://jams.center/unity/)
+
 - __2017/11/20__: Virtual Reality Initation #3 ([Objectives](https://github.com/JamsCenter/Teaching/blob/master/Objectives/2017_11_20_HelloVR_Technobel.pdf))
+- __2017/10/30__: Game Developer in 100 Days [Objectifs](http://www.technifutur.be/formations-informatique-formations-pour-demandeurs-d-emploi-formation-game-developer) - [Online Course](http://jams.center/unity/)
 - __2017/10/06__: Creation of Teaching Simulator ([Video](https://youtu.be/GHykAvW7ZhE) - [Write-up](https://github.com/JamsCenter/2017_10_06_KissYourTeacher/wiki))
 - __2017/10/12__: Ambassador VR at Museomix ([Video](https://www.facebook.com/museomixBE/videos/1113864978748669/))
-Formator teaching:
 - __2017/09/10__: Interface3 team initation to virtual reality ([Trailer](https://www.youtube.com/watch?v=dMkZRtVDVFs))
 - __2017/08/16__: Virtual reality Developer initation #2 ([Objectives](https://github.com/JamsCenter/Teaching/blob/master/Objectives/2017_08_16_HelloVR_Interface3.pdf)) 
 - __2017/08/16__: Virtual reality Developer initation #1 ([Objectives](https://github.com/JamsCenter/Teaching/blob/master/Objectives/2017_06_26_HelloVR_Technocite.pdf)) 
--
 - __2017/01/24__: 24H Virutal reality painting jam ([Video](https://youtu.be/n6uqpYgrE2E))
 - __2016/11/17__: UCLL Hello VR ([Video](https://www.youtube.com/watch?v=c0H4T-7WbLo)) 
 - __2016/09/19__: Hello VR Android ([Info](https://www.meetup.com/fr-FR/Virtual-Reality-in-Belgium/events/233084944/?eventId=233084944))
