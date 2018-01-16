@@ -30,4 +30,5 @@
 - __Certification__:
   - [Oracle Certified Professional, Java SE 6 Programmer](http://jams.center/certifications/J2SE.JPG) 
   - [Développeur Java orienté cloud](http://jams.center/certifications/J2EE.JPG)
-  - [Certificat d'Enseignement Secondaire supérieur](http://jams.center/certifications/CESS.JPG) - curriculum:[PDF](http://jams.center/cv/2017_Eloi_cv_vr.pdf)
+  - [Certificat d'Enseignement Secondaire supérieur](http://jams.center/certifications/CESS.JPG) 
+- [Downloadable curriculum, PDF](http://jams.center/cv/2017_Eloi_cv_vr.pdf)
