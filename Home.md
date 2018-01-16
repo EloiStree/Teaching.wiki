@@ -11,7 +11,7 @@
 -  **2017/08/16** : Virtual reality Developer initation #1 ([Objectives](https://github.com/JamsCenter/Teaching/blob/master/Objectives/2017_06_26_HelloVR_Technocite.pdf)) 
 -  **2017/01/24** : 24H Virutal reality painting jam ([Video](https://youtu.be/n6uqpYgrE2E))
 -  **2016/11/17** : UCLL Hello VR ([Video](https://www.youtube.com/watch?v=c0H4T-7WbLo)) 
--  **2016/09/19** : Hello VR Android ([Info](https://www.meetup.com/fr-FR/Virtual-Reality-in-Belgium/events/233084944/?eventId=233084944))
+-  **2016/09/19** : Hello VR for Android ([Info](https://www.meetup.com/fr-FR/Virtual-Reality-in-Belgium/events/233084944/?eventId=233084944))
 # Virtual Teacher simulator 
 [![](https://img.itch.zone/aW1hZ2UvMTgyMzI5Lzg1MjM1My5qcGc=/original/JFR7%2FY.jpg)](https://www.youtube.com/watch?v=GHykAvW7ZhE)     
 [Watch game trailer](https://www.youtube.com/watch?v=GHykAvW7ZhE) - [More educational game](https://github.com/JamsCenter/2017_10_06_KissYourTeacher/wiki)
