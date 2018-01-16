@@ -47,5 +47,5 @@
   - SimWheels [Brussels](https://www.facebook.com/simwheels/videos/378540242588074/)
   - Design Space Analytics [Stuttgart](https://www.youtube.com/watch?v=qC3UC1z_lOs&t=16s)
   - Unknow Radio [GDC](https://youtu.be/NBMxmFj_PN4)
-- [Projects & Research](http://www.jams.center/projectsandresearches/)
-- [Contests & Game Jam](http://www.jams.center/jamsandhacks/)
+- [Projects & Researches](http://www.jams.center/projectsandresearches/)
+- [Contests & Game Jams](http://www.jams.center/jamsandhacks/)
