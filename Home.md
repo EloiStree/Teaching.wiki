@@ -36,7 +36,9 @@
 [![](https://github.com/JamsCenter/Teaching/blob/master/WebRef/EloiStreeSkills2017.jpg)](https://docs.google.com/document/d/1oYvmpW8AlGxmX0fbCQzUhDohjQRVh8333s01QkuKsxc/edit?usp=sharing)
 ## Documents
 - [Services Proposition](https://docs.google.com/document/d/1oYvmpW8AlGxmX0fbCQzUhDohjQRVh8333s01QkuKsxc/edit?usp=sharing)  
-- __Certification__:
+- __Certification__
+  - [ Développeur en transmedia et gaming (June-Dec 2014)](http://www.technocite.be/index.php/fr/component/detailsform/?form=1019&utm_source=Sarbacane&utm_medium=email&utm_campaign=12%2F06%2F2014+Newsletter_transmedia_gaming) ([Info](https://www.technocite.be/index.php/blog/88-blog-it-jeu-video-formation-div/211-le-transmedia-et-le-gaming-lassociation-gagnante))
+  - [Casual and Serious Gaming (Sep-Dec 2013)](https://www.exoa.fr/formation-en-developpement-de-jeux-video/)
   - [Oracle Certified Professional, Java SE 6 Programmer](http://jams.center/certifications/J2SE.JPG) 
   - [Développeur Java orienté cloud](http://jams.center/certifications/J2EE.JPG)
   - [Certificat d'Enseignement Secondaire supérieur](http://jams.center/certifications/CESS.JPG) 
