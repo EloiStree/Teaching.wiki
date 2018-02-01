@@ -8,6 +8,7 @@
 -  **2017/10/06** : Creation of Teaching Simulator ([Video](https://youtu.be/GHykAvW7ZhE) - [Write-up](https://github.com/JamsCenter/2017_10_06_KissYourTeacher/wiki))
 -  **2017/10/12** : Ambassador/Coach VR at Museomix ([Video](https://www.facebook.com/museomixBE/videos/1113864978748669/))
 -  **2017/09/10** : Virtual reality briefing with the Interface3 team ([Trailer](https://www.youtube.com/watch?v=dMkZRtVDVFs))
+-  **2017/09/12-20:** : Virtual reality coach workshop ()
 -  **2017/08/16** : Virtual reality Developer initation #2 ([Objectives](https://github.com/JamsCenter/Teaching/blob/master/Objectives/2017_08_16_HelloVR_Interface3.pdf)) 
 -  **2017/08/16** : Virtual reality Developer initation #1 ([Objectives](https://github.com/JamsCenter/Teaching/blob/master/Objectives/2017_06_26_HelloVR_Technocite.pdf)) 
 -  **2017/03/30** : Write-up on Girleek (IoT for kids and girls) ([Interview](https://youtu.be/QYCJcKgF0b0))
